@@ -1,12 +1,24 @@
 # Todo App
 
-A responsive, full-stack todo-list application. Users can create an account, organize tasks into lists, and manage each task. The React frontend communicates with a REST API, and PostgreSQL stores users, lists, and tasks.
+A responsive, full-stack todo-list application built for the Warm Up Exercise Brief. Users can create an account, organize tasks into lists, and manage each task. The React frontend communicates with a REST API, and PostgreSQL stores users, lists, and tasks.
+
+## Live Demo
+
+- **Frontend:** https://todo-list-app-alpha.vercel.app
+- **Backend API:** https://todowithpostgress.vercel.app
+
+### Test Account (for Judges)
+
+- **Email:** `demo@todoapp.com`
+- **Password:** `DemoPass123!`
+
+*(Pre-populated with at least one list containing a mix of open and completed items.)*
 
 ## Features
 
 - Sign up and log in with an email address and password.
 - Keep a session across page refreshes using a JWT stored in the browser.
-- Create, select, rename, and delete lists.
+- Create, select, rename, and delete lists (with confirmation).
 - Add, edit, complete, and delete todo items.
 - See the number of open items for each list.
 - Keep lists and tasks private to their owner.
@@ -24,6 +36,7 @@ A responsive, full-stack todo-list application. Users can create an account, org
 | Authentication | JSON Web Tokens (`jsonwebtoken`), password hashing with `bcryptjs` |
 | Other backend packages | `cors`, `dotenv` |
 | Linting | Oxlint |
+| Hosting | Vercel (frontend & backend), Neon (PostgreSQL database) |
 
 The frontend is a single-page application. `App.jsx` owns the authentication and application state, while the UI is organized into focused React components.
 
